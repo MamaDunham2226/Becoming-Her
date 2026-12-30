@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ff4fa6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Becoming Her — Growing in Grace. Living with Purpose.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Becoming Her app package: Version 17 — Icon Glow-Up -->
+  <title>Becoming Her | Version 17</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">♡</div>
+    <div><div class="brand-name">Becoming <em>Her</em></div><div class="brand-tag">GROWING IN GRACE · LIVING WITH PURPOSE</div></div>
+    <button class="icon-button" id="todayBtn" aria-label="Go to today">✧</button>
+  </header>
+
+  <main>
+    <section class="hero panel">
+      <p class="eyebrow" id="dateLabel">YOUR DAY, WITH PURPOSE</p>
+      <h1>Become her. Take up space. <span>✦</span></h1>
+      <p class="hero-copy">Big goals. Soft heart. No playing small. ♡</p>
+      <div class="verse">
+        <div class="verse-label">A LITTLE TRUTH TO CARRY TODAY</div>
+        <p id="verseText">Place your plans and work in God's hands, and let Him guide your way.</p>
+        <small id="verseRef">Proverbs 16:3 · NLT</small>
+        <a class="text-link scripture-link" href="https://www.newlivingtranslation.com/" target="_blank" rel="noopener">Read this passage in the NLT ↗</a>
+      </div>
+    </section>
+
+    <section class="dashboard-intro">
+      <div><p class="eyebrow">YOUR PERSONAL SPACE</p><h2>Today is yours. Go make it count.</h2></div>
+      <span class="sparkle">✿</span>
+    </section>
+
+    <section class="panel progress-panel">
+      <div class="row-between"><div><p class="eyebrow">YOUR DAILY CHECK-IN</p><h2>Look at you showing up!</h2></div><span class="flower">♡</span></div>
+      <div class="row-between progress-caption"><span id="progressText">0 of 0 daily items complete</span><b id="progressPercent">0%</b></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <p class="muted tiny">No perfection. Just progress, pretty girl. ✨</p>
+    </section>
+
+    <section id="tabContent" class="tab-content" aria-live="polite"></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation" role="navigation">
+    <button class="nav-item active" data-tab="today"><span>⌂</span><small>Today</small></button>
+    <button class="nav-item" data-tab="plan"><span>☷</span><small>Plan</small></button>
+    <button class="nav-item" data-tab="wellness"><span>♡</span><small>Wellness</small></button>
+    <button class="nav-item" data-tab="glow"><span>✧</span><small>Glow Up</small></button>
+    <button class="nav-item" data-tab="faith"><span>✝</span><small>Faith</small></button>
+    <button class="nav-item" data-tab="home"><span>⌂</span><small>Family</small></button>
+    <button class="nav-item more-nav" data-open-more><span>•••</span><small>More</small></button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
